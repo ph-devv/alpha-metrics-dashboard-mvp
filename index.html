@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Conversão - Alpha Metrics</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Alpha Metrics: Desempenho do Funil</h1>
+        <p>Visão geral de performance para o cliente de alto valor.</p>
+    </header>
+
+    <main class="dashboard-container">
+        
+        <section class="kpi-grid">
+            <div class="kpi-box">
+                <h2>Total de Visitantes</h2>
+                <p id="visitantes-valor" class="metric-value">0</p>
+                <small>Pessoas que viram a página.</small>
+            </div>
+            
+            <div class="kpi-box">
+                <h2>Total de Leads</h2>
+                <p id="leads-valor" class="metric-value">0</p>
+                <small>Pessoas que preencheram o formulário.</small>
+            </div>
+            
+            <div class="kpi-box success">
+                <h2>Taxa de Conversão</h2>
+                <p id="conversao-valor" class="metric-value">0.00%</p>
+                <small>O Retorno Real da Página (KPI Crítico).</small>
+            </div>
+        </section>
+
+        <section class="actions">
+            <h3>Simulação de Dados (Para Teste)</h3>
+            <input type="number" id="input-visitantes" placeholder="Novos Visitantes" value="1000">
+            <input type="number" id="input-leads" placeholder="Novos Leads" value="35">
+            <button onclick="calcularConversao()">Calcular Desempenho</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Codificado com Foco Implacável. <!--Próximo passo: Integração Next.js/Node.js--></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
